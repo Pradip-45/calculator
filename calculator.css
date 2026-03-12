@@ -1,0 +1,108 @@
+/* #Calculator{
+  background-color: rgba(0, 0, 0, 0.388);
+  border: 1px solid rgba(0, 0, 0, 0.591);
+  border-radius: 5px;
+  width: 200px;
+}
+
+#display{
+  margin: 10px;
+  width: 85%;
+  font-size: 30px;
+}
+
+.Button_container{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.button{
+  background-color: rgba(255, 0, 255, 0.327);
+  width: 45px;
+  height: 45px;
+  margin: 3px;
+} */
+
+/* Full screen center */
+/* Center calculator */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  font-family: Arial, sans-serif;
+}
+
+/* Calculator box */
+.calculator {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 300px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Display */
+#display {
+  width: 100%;
+  height: 60px;
+  font-size: 28px;
+  text-align: right;
+  padding: 5px 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  grid-auto-flow: dense;
+}
+/* Buttons */
+button {
+  height: 50px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: rgba(255, 0, 255, 0.35);
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: rgba(255, 0, 255, 0.6);
+}
+
+/* Special buttons */
+.zero {
+  grid-column: span 2;
+}
+
+.equal {
+  grid-row: span 2;
+  background-color: #ff9800;
+}
+
+.equal:hover {
+  background-color: #e68900;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 400px) {
+  button {
+    height: 45px;
+    font-size: 16px;
+  }
+
+  #display {
+    font-size: 24px;
+  }
+}
